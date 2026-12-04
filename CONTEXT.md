@@ -67,7 +67,7 @@ Exemples : Notrelec, Thess.
 ### Réalisation
 Un travail livré à périmètre fermé, dont Romain a porté seul la conception,
 le développement et la livraison.
-Exemples : Doglife, LM Énergie, ce portfolio.
+Exemples : Doglife, LM Énergie, BattleCRM, ce portfolio.
 
 ### Étude de cas
 La page dédiée d'un travail. Format contraint et identique pour tous :

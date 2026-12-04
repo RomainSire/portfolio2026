@@ -6,7 +6,7 @@ secteur: "Identité et site"
 periode: "2026"
 accroche: "Une identité construite sur une règle, un site écrit avec un agent IA, et un dépôt public pour le vérifier."
 role: "Charte graphique, conception, développement, déploiement."
-ordre: 5
+ordre: 6
 visuelAlt: "Page d'accueil de ce site."
 sansVisuel: "Vous la regardez."
 rayon: true
